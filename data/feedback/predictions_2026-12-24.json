@@ -1,0 +1,134 @@
+[
+  {
+    "ticker": "CIEN",
+    "date": "2026-12-23",
+    "opinion": "HOLD",
+    "score": 49.49927220079185,
+    "buyProbability": 35.8,
+    "sellProbability": 37.6,
+    "holdProbability": 26.6,
+    "confidence": "low",
+    "close": 274.3800048828125,
+    "indicators": {
+      "rsi": 49.38,
+      "stochasticK": 63.45219552186331,
+      "williamsR": -36.5478044781367,
+      "patternScore": 1,
+      "macd": 0.3314096499712491,
+      "macdSignal": 1.232564149079514,
+      "macdHistogram": -0.901154499108265,
+      "sma20": 270.7954986572266,
+      "ema20": 273.7387784413859
+    }
+  },
+  {
+    "ticker": "GLW",
+    "date": "2026-12-23",
+    "opinion": "HOLD",
+    "score": 112.65966666666665,
+    "buyProbability": 53.2,
+    "sellProbability": 38.8,
+    "holdProbability": 8,
+    "confidence": "medium",
+    "close": 109.0999984741211,
+    "indicators": {
+      "rsi": 48.99,
+      "stochasticK": 67.86865256923443,
+      "williamsR": -32.13134743076557,
+      "patternScore": 0,
+      "macd": -1.1021151909461366,
+      "macdSignal": -0.49256393236992024,
+      "macdHistogram": -0.6095512585762164,
+      "sma20": 108.05949974060059,
+      "ema20": 108.59106123174908
+    }
+  },
+  {
+    "ticker": "GOOGL",
+    "date": "2026-12-23",
+    "opinion": "HOLD",
+    "score": 125.7485732877885,
+    "buyProbability": 48.2,
+    "sellProbability": 51.8,
+    "holdProbability": 0,
+    "confidence": "medium",
+    "close": 289.4200134277344,
+    "indicators": {
+      "rsi": 53.63,
+      "stochasticK": 80.7110943413337,
+      "williamsR": -19.288905658666295,
+      "patternScore": 2,
+      "macd": -2.715319902468991,
+      "macdSignal": -1.8835966539518898,
+      "macdHistogram": -0.8317232485171013,
+      "sma20": 281.7335037231445,
+      "ema20": 282.52737591885557
+    }
+  },
+  {
+    "ticker": "INTC",
+    "date": "2026-12-23",
+    "opinion": "HOLD",
+    "score": 115.767,
+    "buyProbability": 53.9,
+    "sellProbability": 46,
+    "holdProbability": 0.1,
+    "confidence": "medium",
+    "close": 58,
+    "indicators": {
+      "rsi": 47.81,
+      "stochasticK": 75.42089041286499,
+      "williamsR": -24.579109587135008,
+      "patternScore": 0,
+      "macd": -0.8453846222315136,
+      "macdSignal": -0.42037040351802485,
+      "macdHistogram": -0.4250142187134887,
+      "sma20": 57.02200012207031,
+      "ema20": 57.69742302117629
+    }
+  },
+  {
+    "ticker": "POET",
+    "date": "2026-12-23",
+    "opinion": "HOLD",
+    "score": 172.22539211305343,
+    "buyProbability": 62.6,
+    "sellProbability": 37.4,
+    "holdProbability": 0,
+    "confidence": "high",
+    "close": 3.880000114440918,
+    "indicators": {
+      "rsi": 43.44,
+      "stochasticK": 25.274731608754525,
+      "williamsR": -74.72526839124548,
+      "patternScore": 0,
+      "macd": -0.08423079282809498,
+      "macdSignal": -0.14668804033529476,
+      "macdHistogram": 0.062457247507199776,
+      "sma20": 4.048500037193298,
+      "ema20": 4.105309717585643
+    }
+  },
+  {
+    "ticker": "TSLA",
+    "date": "2026-12-23",
+    "opinion": "HOLD",
+    "score": 180,
+    "buyProbability": 67.4,
+    "sellProbability": 32.6,
+    "holdProbability": 0,
+    "confidence": "high",
+    "close": 394.0199890136719,
+    "indicators": {
+      "rsi": 55.52,
+      "stochasticK": 62.26995448934787,
+      "williamsR": -37.73004551065213,
+      "patternScore": 1,
+      "macd": -11.877243628868712,
+      "macdSignal": -4.981509564608928,
+      "macdHistogram": -6.895734064259784,
+      "sma20": 384.83000030517576,
+      "ema20": 381.4972163044732
+    }
+  }
+]
